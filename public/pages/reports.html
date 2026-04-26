@@ -1,0 +1,35 @@
+<div class="row g-4 mb-4">
+    <div class="col-md-4">
+        <div class="card p-3 h-100">
+            <h6 class="fw-bold mb-3"><i class="fas fa-filter me-2 text-primary"></i> Report Filters</h6>
+            <form>
+                <div class="mb-3">
+                    <label class="form-label">Department</label>
+                    <select class="form-select">
+                        <option>All Departments</option>
+                        <option>Computer Science</option>
+                        <option>Information Technology</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Company</label>
+                    <select class="form-select">
+                        <option>All Companies</option>
+                        <option>TechNova</option>
+                        <option>DataCore</option>
+                    </select>
+                </div>
+                <button type="button" class="btn btn-primary w-100" onclick="showToast('Report Generated (Mock)')">Generate Report</button>
+            </form>
+        </div>
+    </div>
+    <div class="col-md-8">
+        <div class="card p-4 h-100 d-flex align-items-center justify-content-center text-muted">
+            <div class="text-center">
+                <i class="fas fa-chart-line fs-1 mb-3"></i>
+                <h5>Select filters to generate report</h5>
+                <p>Detailed placement data will appear here.</p>
+            </div>
+        </div>
+    </div>
+</div>
